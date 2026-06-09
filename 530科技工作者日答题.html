@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8">
+
+<title>随机二维码</title>
+
+</head>
+
+<body>
+
+<script>
+
+// 替换成你自己的3个二维码直链
+
+var qrList = [
+
+    "https://s41.ax1x.com/2026/06/09/pmumh3n.png",
+
+    "https://s41.ax1x.com/2026/06/09/pmumouV.png",
+
+    "https://s41.ax1x.com/2026/06/09/pmumTBT.png"
+
+];
+
+var randomUrl = qrList[Math.floor(Math.random() * qrList.length)];
+
+window.location.href = randomUrl;
+
+</script>
+
+</body>
+
+</html>
